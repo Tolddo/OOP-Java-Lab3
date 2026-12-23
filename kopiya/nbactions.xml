@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<actions>
+    <action>
+        <actionName>run</actionName>
+        <goals>
+            <goal>org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile</goal>
+            <goal>org.codehaus.mojo:exec-maven-plugin:3.6.3:exec</goal>
+        </goals>
+        <properties>
+            <exec.executable>java</exec.executable>
+            <exec.vmArgs>-Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8</exec.vmArgs>
+            <exec.mainClass>lab3.Backup</exec.mainClass>
+            <exec.args>${exec.vmArgs} -classpath %classpath ${exec.mainClass}</exec.args>
+        </properties>
+    </action>
+    <action>
+        <actionName>run.single.main</actionName>
+        <goals>
+            <goal>org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile</goal>
+            <goal>org.codehaus.mojo:exec-maven-plugin:3.6.3:exec</goal>
+        </goals>
+        <properties>
+            <exec.executable>java</exec.executable>
+            <exec.vmArgs>-Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8</exec.vmArgs>
+            <exec.mainClass>lab3.Backup</exec.mainClass>
+            <exec.args>${exec.vmArgs} -classpath %classpath ${exec.mainClass}</exec.args>
+        </properties>
+    </action>
+</actions>
